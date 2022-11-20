@@ -11,3 +11,4 @@ That being said it has functionality that needs to be documented even though on 
  4. [Loops](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Loops)
  5. [resources](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Resources)
  6. [Asserts](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Asserts)
+ 7. [Misc](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Misc)
