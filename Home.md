@@ -9,3 +9,4 @@ That being said it has functionality that needs to be documented even though on 
  2. [Variables](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Variables)
  3. [Logic](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Logic)
  4. [Loops](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Loops)
+ 5. [resources](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Resources)
