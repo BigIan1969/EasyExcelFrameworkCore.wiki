@@ -6,3 +6,4 @@ That being said it has functionality that needs to be documented even though on 
 
 # Contents
  1. [Overview](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Overview)
+ 2. [Variables](https://github.com/BigIan1969/EasyExcelFrameworkCore/wiki/Variables)
