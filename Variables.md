@@ -65,3 +65,24 @@ Set's a local Integer variable to 7
 
 ### Globals
 All the Same variables are supported with Global Scope utilising Set Global rather than Set Local
+
+### Parameters
+Parameters can be passed to any Worksheet and referred to like any other variable as PARAM1 - PARAM???, however, to make life easier and to make things easier to read these parameters can be mapped to Local Variables via the Parameters Action
+
+Example:
+Calling Worksheet\
+|Action| | |
+|:---|:---|:---|
+|Set Local|MyVar|Test|
+|MyWorksheet|MyVar|Test Value|
+
+MyWorksheet
+|Action| | |
+|:---|:---|:---|
+|Parameters|MyVarPassed|TestVal|
+|If|MyVarPassed!="Test"|ThrowException|
+|If|TestVal!="Test Value"|ThrowException|
+
+The Calling Worksheet sets a local Variable MyVar to "test" and passes it and the value "Test Value" as the 1st & 2nd parameters of MyWorksheet.\
+On the 1st row of My Worksheet it calls Parameters with the names of the variables it wants to assign to those parameters
+We Then verify that the Parameters equal their expected values
