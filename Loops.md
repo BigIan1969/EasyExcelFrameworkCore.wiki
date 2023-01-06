@@ -14,7 +14,7 @@ e.g.
 
 ##### MySheet
 | | | |
-|:---|
+|:---|---|---|
 |Test Data 1|
 |Test Data 2|
 |Test Data 3|
